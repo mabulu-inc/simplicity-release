@@ -6,6 +6,13 @@ All notable changes to `@smplcty/release` are recorded here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Maintenance release with **no behavior changes**. `semver` is updated to
+  7.8.6, development tooling to current versions, and release tooling no longer
+  pulls in a vulnerable `basic-ftp` (a development dependency that never
+  reached consumers).
+
 ## [1.0.0] - 2026-10-20
 
 ### Removed
