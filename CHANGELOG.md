@@ -6,6 +6,8 @@ All notable changes to `@smplcty/release` are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.0.1] - 2026-12-14
+
 ### Changed
 
 - Maintenance release with **no behavior changes**. `semver` is updated to
