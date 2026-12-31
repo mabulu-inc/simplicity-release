@@ -6,6 +6,8 @@ All notable changes to `@smplcty/release` are recorded here. The format follows
 
 ## [Unreleased]
 
+## [1.0.2] - 2026-12-30
+
 ### Changed
 
 - Maintenance release with **no behavior changes**: the published code is the
